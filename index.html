@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quad Parts: Essential Components for Performance and Reliability</title>
+<meta name="description" content="A complete guide to quad parts: engine, suspension, brakes, tires and electrical components, OEM vs aftermarket, upgrades and maintenance tips.">
+<style>
+:root{--bg:#f3f6f4;--card:#fff;--ink:#14201b;--dk:#0b1f1a;--dk2:#133329;--gr:#1f9d63;--gr2:#157a4b;--am:#ffb000;--line:#dde6e1;--soft:#eaf8f1;--muted:#56665f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:17px}
+a{color:var(--gr2);font-weight:600;text-decoration:none;border-bottom:2px solid rgba(31,157,99,.35);transition:.2s}
+a:hover{color:var(--gr);border-color:var(--gr)}
+header{background:var(--dk);position:sticky;top:0;z-index:50;box-shadow:0 2px 14px rgba(0,0,0,.35);border-bottom:3px solid var(--am)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 5vw;height:66px;white-space:nowrap}
+.logo{color:#fff;font-weight:800;font-size:1.3rem;letter-spacing:.5px;border:0}
+.logo span{color:var(--am)}
+.logo:hover{color:#fff}
+nav{display:flex;gap:6px;overflow-x:auto}
+nav a{color:#cfe0d8;font-size:.92rem;font-weight:600;padding:8px 13px;border-radius:8px;border:0}
+nav a:hover{background:var(--gr);color:#fff}
+.hero{background:linear-gradient(135deg,rgba(11,31,26,.97),rgba(19,51,41,.93)),repeating-linear-gradient(60deg,#133329 0 16px,#0b1f1a 16px 32px);color:#fff;padding:90px 5vw 80px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:440px;height:440px;border-radius:50%;background:radial-gradient(var(--gr),transparent 70%);opacity:.4}
+.badge{display:inline-block;background:var(--am);color:var(--dk);font-size:.78rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;padding:6px 14px;border-radius:30px;margin-bottom:20px}
+.hero h1{font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.15;max-width:1000px;margin-bottom:22px;position:relative}
+.hero p{max-width:920px;color:#d0e2d9;font-size:1.1rem;margin-bottom:16px;position:relative}
+.hero a{color:var(--am);border-color:var(--am)}
+.hero a:hover{color:#fff;border-color:#fff}
+.stats{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px;position:relative}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:14px 22px;border-radius:12px;font-weight:700}
+.stat small{display:block;color:#a9c3b7;font-weight:500;font-size:.8rem}
+main{width:100%;padding:50px 5vw}
+.layout{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:start}
+aside{position:sticky;top:90px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+aside h4{font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+aside a{display:block;font-size:.93rem;color:var(--ink);font-weight:500;padding:7px 10px;border:0;border-left:3px solid transparent;border-radius:0 6px 6px 0}
+aside a:hover{background:var(--soft);border-left-color:var(--gr);color:var(--gr2)}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:36px 40px;margin-bottom:28px;box-shadow:0 4px 18px rgba(11,31,26,.05)}
+h2{font-size:1.85rem;line-height:1.25;margin-bottom:16px;padding-left:16px;border-left:6px solid var(--gr)}
+h3{font-size:1.25rem;margin:22px 0 8px;color:var(--dk2)}
+p{margin-bottom:14px;color:#2a3832}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;margin-top:20px}
+.card{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--gr);border-radius:12px;padding:22px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(31,157,99,.18)}
+.card h3{margin-top:0;font-size:1.12rem}
+.card p{font-size:.97rem}
+.card p:last-child{margin-bottom:0}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:18px 0}
+.mini div{background:var(--soft);border:1px solid #bfe6d2;border-radius:12px;padding:16px;font-size:.96rem}
+.mini b{display:block;color:var(--gr2);margin-bottom:4px}
+ul.list{list-style:none;margin:12px 0}
+ul.list li{background:var(--bg);border-left:4px solid var(--gr);padding:12px 16px;margin-bottom:10px;border-radius:0 10px 10px 0}
+ul.list b{color:var(--dk)}
+.tw{overflow-x:auto;margin:18px 0;border-radius:12px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th{background:var(--dk);color:#fff;text-align:left;padding:14px 18px;font-size:.95rem}
+td{padding:13px 18px;border-top:1px solid var(--line)}
+tr:nth-child(even) td{background:#f9fbfa}
+td:first-child{font-weight:700;color:var(--dk2)}
+.note{background:#fff8e6;border:1px solid #ffe08a;border-radius:12px;padding:16px 20px;margin-top:16px}
+.dark{background:linear-gradient(135deg,var(--dk),var(--dk2));color:#fff;border:0}
+.dark h2{color:#fff;border-color:var(--am)}
+.dark p{color:#d0e2d9}
+.dark a{color:var(--am);border-color:var(--am)}
+.warn{border-top:6px solid var(--am)}
+.cta{background:linear-gradient(135deg,var(--gr),var(--gr2));color:#fff;border:0}
+.cta h2{color:#fff;border-color:var(--am)}
+.cta p{color:#eafff4}
+details{background:var(--bg);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+summary{cursor:pointer;font-weight:700;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary:after{content:"+";color:var(--gr);font-size:1.4rem;line-height:1}
+details[open] summary:after{content:"–"}
+details[open] summary{background:var(--soft)}
+details p{padding:14px 20px 4px}
+footer{background:var(--dk);color:#a9c3b7;padding:50px 5vw 24px;border-top:4px solid var(--am)}
+.fgrid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;padding-bottom:28px;border-bottom:1px solid #24443a}
+.fgrid p{color:#a9c3b7;max-width:480px;margin-top:10px}
+.social{display:flex;gap:12px;margin-top:6px}
+.social a{width:44px;height:44px;border-radius:50%;background:#1b3a30;display:flex;align-items:center;justify-content:center;border:0;color:#fff;transition:.25s}
+.social a:hover{background:var(--gr);transform:translateY(-3px)}
+.social svg{width:20px;height:20px;fill:currentColor}
+footer h4{color:#fff;margin-bottom:10px}
+.copy{text-align:center;padding-top:20px;font-size:.88rem}
+@media(max-width:960px){.layout{grid-template-columns:1fr}aside{display:none}section{padding:26px 22px}.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="hbar">
+<a class="logo" href="#top">4Wheels<span>ATV</span></a>
+<nav>
+<a href="#types">Part Types</a><a href="#essential">Essential Parts</a><a href="#choose">Choosing</a><a href="#oem">OEM vs Aftermarket</a><a href="#upgrades">Upgrades</a><a href="#signs">Warning Signs</a><a href="#maintenance">Maintenance</a><a href="#buy">Where to Buy</a><a href="#faqs">FAQs</a>
+</nav>
+</div>
+</header>
+
+<div class="hero" id="top">
+<span class="badge">ATV Parts Guide</span>
+<h1>Quad Parts: Essential Components for Performance and Reliability</h1>
+<p>Choosing the right <a href="https://4wheelsatv.us">quad parts</a> is essential for maintaining the performance, safety, and reliability of an all-terrain vehicle (ATV). Whether you use your quad for recreational riding, off-road adventures, farm work, or competitive racing, every component plays an important role in how your vehicle operates. From engine components and braking systems to suspension upgrades and replacement tires, quality parts help keep your ATV running smoothly in different riding conditions.</p>
+<p>Quad bikes are designed to handle challenging environments, including muddy trails, rocky paths, sandy landscapes, and uneven surfaces. However, regular use can cause certain components to wear out or become damaged. Replacing worn parts at the right time helps prevent additional mechanical problems and improves the overall riding experience.</p>
+<p>Understanding the different types of ATV components, their functions, and how to select suitable replacements can make maintenance easier. This guide explores the most important quad parts, common replacement needs, performance upgrades, and practical tips for choosing reliable components.</p>
+<div class="stats">
+<div class="stat">5 Core Systems<small>Engine to Electrical</small></div>
+<div class="stat">OEM vs Aftermarket<small>Side-by-side table</small></div>
+<div class="stat">8 FAQs<small>Answered clearly</small></div>
+</div>
+</div>
+
+<main>
+<div class="layout">
+<aside>
+<h4>On This Page</h4>
+<a href="#types">Types of Quad Parts</a>
+<a href="#essential">Essential ATV Parts</a>
+<a href="#choose">Choosing the Right Parts</a>
+<a href="#oem">OEM vs Aftermarket</a>
+<a href="#upgrades">Performance Upgrades</a>
+<a href="#signs">Signs of Replacement</a>
+<a href="#maintenance">Maintenance Tips</a>
+<a href="#buy">Where to Buy</a>
+<a href="#conclusion">Conclusion</a>
+<a href="#faqs">FAQs</a>
+</aside>
+
+<div>
+
+<section id="types">
+<h2>Understanding Different Types of Quad Parts</h2>
+<p>A quad bike consists of several mechanical and electrical systems that work together to provide power, control, stability, and comfort. Each system contains specific components that require regular inspection and occasional replacement.</p>
+<div class="mini">
+<div><b>Engine</b>Generates the power needed to move the vehicle.</div>
+<div><b>Transmission</b>Transfers that power to the wheels.</div>
+<div><b>Suspension</b>Absorbs shocks from uneven terrain.</div>
+<div><b>Brakes</b>Provide stopping control.</div>
+<div><b>Electrical</b>Supports ignition, lighting, and other essential functions.</div>
+</div>
+<p>Engine components are responsible for generating the power needed to move the vehicle. Transmission parts transfer that power to the wheels, while suspension components help absorb shocks from uneven terrain. Braking systems provide stopping control, and electrical components support ignition, lighting, and other essential functions.</p>
+<p>Understanding these categories helps ATV owners identify the correct replacement components instead of purchasing parts that may not fit their particular model.</p>
+</section>
+
+<section id="essential">
+<h2>Essential ATV Parts Every Owner Should Know</h2>
+<p>Maintaining an ATV requires attention to several important components. Some parts experience more wear because of frequent movement, friction, heat, or exposure to dirt and moisture.</p>
+<div class="cards">
+<div class="card"><h3>1. Engine and Performance Components</h3>
+<p>The engine is the heart of every quad bike. It produces the power required for acceleration, climbing, towing, and general riding. Important engine components include pistons, cylinders, spark plugs, air filters, oil filters, gaskets, and valves.</p>
+<p>Air filters are particularly important because they prevent dust and debris from entering the engine. This is especially useful for riders who regularly travel through sandy or dusty environments. Spark plugs also require attention because worn or damaged plugs can cause starting difficulties, rough idling, and reduced engine performance.</p>
+<p>Replacing damaged engine components with compatible parts helps maintain reliable operation and can prevent more expensive mechanical repairs.</p></div>
+<div class="card"><h3>2. Suspension and Steering Parts</h3>
+<p>Suspension systems improve stability and riding comfort by absorbing impacts from uneven ground. Common components include shock absorbers, springs, control arms, bushings, and ball joints.</p>
+<p>Steering components are equally important because they allow riders to maintain control while navigating difficult trails. Tie rods, steering stems, bearings, and related hardware should be inspected regularly.</p>
+<p>Worn suspension or steering parts can create unusual noises, excessive vibration, poor handling, or uneven tire wear. Replacing damaged components helps restore predictable handling and a more comfortable riding experience.</p></div>
+<div class="card"><h3>3. Brake System Components</h3>
+<p>A dependable braking system is essential for safe ATV operation. Brake pads, brake discs, calipers, master cylinders, brake lines, and fluid reservoirs all contribute to stopping performance.</p>
+<p>Brake pads gradually wear down through regular use, particularly when riding in muddy or mountainous environments. Damaged brake lines or leaking fluid can also reduce braking effectiveness.</p>
+<p>Owners should inspect the braking system according to the manufacturer's maintenance schedule. Any unusual brake noise, reduced stopping power, or fluid leakage should be addressed before the next ride.</p></div>
+<div class="card"><h3>4. Tires and Wheel Components</h3>
+<p>ATV tires are designed for different surfaces and riding conditions. Some are suitable for mud, while others offer better traction on sand, rocks, grass, or hard-packed trails.</p>
+<p>Wheel rims, hubs, bearings, lug nuts, and valve stems also contribute to proper wheel operation. Incorrect tire pressure can affect traction, steering, stability, and tire life.</p>
+<p>Choosing tires that match your riding environment is important. Always follow the manufacturer's recommendations for tire size, pressure, and load capacity.</p></div>
+<div class="card"><h3>5. Electrical and Ignition Parts</h3>
+<p>Modern quad bikes depend on electrical components for starting, lighting, charging, and other functions. Common electrical parts include batteries, ignition coils, starter motors, switches, wiring harnesses, fuses, and voltage regulators.</p>
+<p>Electrical problems can sometimes appear as engine starting difficulties, inconsistent lights, or unexpected power interruptions. Checking battery connections, wiring condition, and charging performance can help identify potential issues before they become serious.</p></div>
+</div>
+</section>
+
+<section id="choose">
+<h2>How to Choose the Right Quad Parts</h2>
+<p>Selecting compatible replacement components is just as important as choosing good-quality products. Even a well-manufactured part may not work correctly if it is designed for a different ATV model.</p>
+<p>Before purchasing replacement components, check the manufacturer's name, model, year, engine capacity, and vehicle identification number (VIN) where applicable. These details can help narrow down compatible products.</p>
+<p>Here are some important considerations when comparing different options:</p>
+<ul class="list">
+<li><b>Vehicle Compatibility:</b> Confirm that the component matches your ATV's exact make, model, and production year.</li>
+<li><b>Material Quality:</b> Look for durable materials designed to withstand vibration, dirt, moisture, and demanding riding conditions.</li>
+<li><b>Manufacturer Specifications:</b> Compare dimensions, ratings, and technical requirements with the original component.</li>
+<li><b>Product Warranty:</b> Review warranty coverage and return conditions before purchasing.</li>
+<li><b>Seller Reputation:</b> Choose suppliers that provide accurate product descriptions and dependable customer support.</li>
+<li><b>Installation Requirements:</b> Determine whether professional installation or specialized tools are needed.</li>
+</ul>
+<p>Taking time to verify these details can reduce purchasing mistakes and help you avoid unnecessary replacement costs. If you would like more help comparing <a href="https://4wheelsatv.us">ATV models, parts and riding essentials</a>, a dedicated ATV resource can make matching components to your vehicle much easier.</p>
+</section>
+
+<section id="oem">
+<h2>OEM vs Aftermarket Quad Parts: Which Is Better?</h2>
+<p>ATV owners generally have two main choices when replacing components: original equipment manufacturer (OEM) parts and aftermarket alternatives.</p>
+<p>OEM parts are manufactured by the vehicle manufacturer or its approved suppliers. They are generally designed to match the original equipment specifications and provide a straightforward replacement option.</p>
+<p>Aftermarket components are produced by independent manufacturers. They may offer more variety, different price points, and specialized performance upgrades.</p>
+<div class="tw"><table>
+<tr><th>Comparison Factor</th><th>OEM Parts</th><th>Aftermarket Parts</th></tr>
+<tr><td>Compatibility</td><td>Designed for specific models</td><td>Depends on product specifications</td></tr>
+<tr><td>Price</td><td>Often more expensive</td><td>Varies by manufacturer</td></tr>
+<tr><td>Availability</td><td>May depend on dealership stock</td><td>Available through multiple suppliers</td></tr>
+<tr><td>Variety</td><td>Usually follows original specifications</td><td>Offers more customization</td></tr>
+<tr><td>Performance</td><td>Maintains original design</td><td>Some offer specialized upgrades</td></tr>
+<tr><td>Warranty</td><td>Depends on manufacturer</td><td>Depends on the supplier</td></tr>
+</table></div>
+<div class="note">Neither option is automatically better for every situation. OEM components are often suitable when maintaining original specifications is the priority. Aftermarket products can be useful when seeking specific upgrades, provided they are properly tested and compatible.</div>
+</section>
+
+<section id="upgrades">
+<h2>Performance Upgrades for Better ATV Riding</h2>
+<p>Some quad owners replace components not because they are damaged but because they want to improve their riding experience. Performance upgrades can enhance handling, comfort, traction, or engine responsiveness when selected carefully.</p>
+<p>A quality suspension upgrade may improve control on rough trails. Suitable tires can provide better traction in particular environments, while improved lighting can increase visibility during low-light conditions.</p>
+<p>Other popular upgrades include stronger protective guards, upgraded handlebars, improved seating, and suitable exhaust components.</p>
+<div class="note">However, modifications should always remain within the vehicle manufacturer's safety specifications and applicable regulations. Increasing engine power without considering braking, cooling, suspension, and drivetrain capacity can create additional risks.</div>
+</section>
+
+<section id="signs" class="warn">
+<h2>Common Signs Your Quad Parts Need Replacement</h2>
+<p>Recognizing early warning signs can help prevent unexpected breakdowns. ATV components rarely remain in perfect condition forever, especially when vehicles are regularly exposed to demanding terrain.</p>
+<p>For example, difficulty starting may indicate a weak battery, faulty starter motor, ignition issue, or fuel system problem. Unusual vibrations could be associated with damaged bearings, loose hardware, or wheel alignment concerns.</p>
+<p>Grinding sounds from the braking system may indicate worn brake pads or damaged discs. Meanwhile, leaking suspension fluid, unstable steering, and uneven tire wear can suggest problems that require inspection.</p>
+<p>Regular maintenance is more effective than waiting until a component fails completely. Checking fluid levels, tire pressure, brake condition, chain tension, and fasteners can help identify developing issues.</p>
+</section>
+
+<section id="maintenance" class="dark">
+<h2>Maintenance Tips to Extend the Life of Quad Parts</h2>
+<p>Taking care of your ATV does not always require complicated mechanical knowledge. A consistent maintenance routine can help preserve important components and improve reliability.</p>
+<p>After riding through mud, sand, or dusty conditions, clean the vehicle carefully to remove accumulated dirt. Check the air filter more frequently when riding in dusty environments, and replace it according to the manufacturer's recommendations.</p>
+<p>Inspect tires for cuts, cracks, and unusual wear. Examine the brakes for damage and check that all important fasteners remain secure. Follow the recommended engine oil and transmission fluid service intervals.</p>
+<p>It is also important to store your quad in a dry, protected location when it is not being used. Proper storage can reduce corrosion, moisture-related electrical problems, and unnecessary component deterioration.</p>
+</section>
+
+<section id="buy">
+<h2>Where to Buy Reliable Quad Parts</h2>
+<p>Finding a dependable supplier is an important part of maintaining your ATV. Buyers can explore authorized dealerships, established powersports retailers, specialist ATV parts stores, and reputable online marketplaces.</p>
+<p>Online shopping makes it easier to compare product specifications, prices, availability, and customer reviews. However, buyers should avoid selecting products based on price alone.</p>
+<p>A reliable supplier should provide clear descriptions, compatibility information, photographs, shipping details, and a suitable return policy. If you are unsure whether a component fits your vehicle, contact the seller before placing an order.</p>
+<p>For expensive engine, suspension, or electrical components, professional advice can help prevent incorrect purchases. Keeping your ATV's model information and existing part numbers available also makes product identification easier.</p>
+</section>
+
+<section id="conclusion" class="cta">
+<h2>Conclusion</h2>
+<p>Choosing the right quad parts is essential for keeping your ATV dependable, safe, and ready for different riding conditions. From engine and braking components to suspension systems, tires, and electrical equipment, every part contributes to the vehicle's overall operation.</p>
+<p>Understanding the difference between OEM and aftermarket products, checking compatibility, and purchasing from reputable suppliers can help you make better maintenance decisions. Regular inspections and timely replacements can also prevent minor problems from developing into expensive repairs.</p>
+<p>Whether you use your quad for recreational adventures, demanding off-road trails, or everyday utility tasks, investing in suitable components and following a consistent maintenance routine will help protect your vehicle and support a better riding experience.</p>
+</section>
+
+<section id="faqs">
+<h2>Frequently Asked Questions (FAQs)</h2>
+<details open><summary>1. What are the most important quad parts?</summary><p>Some of the most important components include engine parts, brake pads, suspension components, tires, steering parts, batteries, filters, and electrical systems. Each plays a role in the vehicle's performance and safety.</p></details>
+<details><summary>2. How do I find the correct parts for my quad bike?</summary><p>Check your ATV's make, model, manufacturing year, engine size, and VIN where applicable. You can also compare the original part number with the replacement product's specifications.</p></details>
+<details><summary>3. Are aftermarket quad parts reliable?</summary><p>Many aftermarket components are reliable when purchased from reputable manufacturers. However, quality varies, so always check product specifications, compatibility, reviews, and warranty information.</p></details>
+<details><summary>4. How often should ATV parts be replaced?</summary><p>Replacement intervals depend on the component, riding conditions, and manufacturer recommendations. Brake pads, filters, tires, and other wear items should be inspected regularly.</p></details>
+<details><summary>5. Can I install quad parts myself?</summary><p>Some basic components can be installed by experienced owners using appropriate tools. However, complex engine, braking, steering, and suspension repairs may require a qualified technician.</p></details>
+<details><summary>6. What quad parts are commonly replaced?</summary><p>Common replacement items include air filters, spark plugs, brake pads, tires, batteries, chains, sprockets, bearings, and suspension components.</p></details>
+<details><summary>7. Are OEM quad parts better than aftermarket alternatives?</summary><p>OEM parts are designed to match original vehicle specifications, while aftermarket products provide additional choices and customization. The right option depends on compatibility, quality, budget, and intended use.</p></details>
+<details><summary>8. Why is regular ATV maintenance important?</summary><p>Regular maintenance helps identify worn or damaged components, reduces the risk of unexpected breakdowns, supports safe operation, and can extend the working life of your quad bike.</p></details>
+</section>
+
+</div>
+</div>
+</main>
+
+<footer>
+<div class="fgrid">
+<div>
+<a class="logo" href="#top">4Wheels<span>ATV</span></a>
+<p>Your trusted resource for ATV, quad and go kart knowledge, from parts and upgrades to safety and maintenance.</p>
+</div>
+<div>
+<h4>Follow Us</h4>
+<div class="social">
+<a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.500 22v-8h2.700l.4-3.200h-3.100V8.900c0-.9.3-1.500 1.600-1.500h1.700V4.500c-.3 0-1.300-.1-2.400-.1-2.400 0-4 1.500-4 4.200v2.400H7.700V14h2.700v8z"/></svg></a>
+<a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.500a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9zm0 2a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zm5.200-3.200a1.100 1.100 0 1 1 0 2.200 1.100 1.100 0 0 1 0-2.200z"/></svg></a>
+<a href="https://youtube.com" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.200 3z"/></svg></a>
+<a href="https://x.com" aria-label="X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.800 3h3l-6.600 7.500L22 21h-6.100l-4.800-6.200L5.600 21h-3l7.100-8.100L2.200 3h6.200l4.300 5.700zm-1 16.200h1.700L7.500 4.700H5.700z"/></svg></a>
+<a href="https://pinterest.com" aria-label="Pinterest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.600 19.300c-.1-.8-.2-2 0-2.900l1.200-5s-.3-.6-.3-1.500c0-1.400.8-2.400 1.800-2.400.9 0 1.300.6 1.300 1.400 0 .9-.5 2.100-.8 3.300-.2 1 .5 1.800 1.500 1.800 1.800 0 3.200-1.900 3.200-4.600 0-2.400-1.700-4.100-4.200-4.100-2.900 0-4.600 2.200-4.600 4.400 0 .9.300 1.800.8 2.300.1.100.1.200.1.300l-.3 1.200c0 .2-.2.200-.4.100-1.300-.6-2.100-2.500-2.100-4 0-3.300 2.400-6.300 6.900-6.300 3.600 0 6.400 2.600 6.400 6 0 3.600-2.300 6.500-5.400 6.500-1.100 0-2.100-.6-2.400-1.200l-.7 2.500c-.2.900-.9 2.100-1.300 2.800A10 10 0 1 0 12 2z"/></svg></a>
+</div>
+</div>
+</div>
+<div class="copy">© 2026 4WheelsATV. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
